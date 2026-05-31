@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  "provider": {
+    "local": {
+      "npm": "@ai-sdk/openai-compatible",
+
+      "options": {
+        "baseURL": "http://your base url/v1"
+      },
+
+      "models": {
+        "mistral": {
+          "name": "name of the model(e.g. mistral-7b-instruct-v0.2)"
+        }
+      }
+    }
+  },
+
+  "model": "name of the model to use(e.g. local/mistral)"
+}
